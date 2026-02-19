@@ -1,0 +1,10 @@
+<h2>Página Productos</h2>
+
+@for (p of productos; track p.id) {
+    <li>
+        {{ p.nombre }}
+        -
+        <!-- Linkear el id para poder acceder a ese producto-->
+        <a [routerLink]="['/producto', p.id]">Ver (id={{ p.id }})</a>
+    </li>
+}

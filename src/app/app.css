@@ -1,0 +1,7 @@
+/* Dar estilo a .activo para que cuando clickemos en el link de la página
+esta se marque de color rojo, indicando dónde nos encontramos. */
+.activo {
+    color: #dd0031;
+    font-weight: 700;
+    border-bottom: 1px solid #dd0031;
+}
